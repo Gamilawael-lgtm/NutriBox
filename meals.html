@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriBox | Customize Meals</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Nutri<span>Box</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="meals.html" class="active">Meals</a>
+            <a href="subscription.html">Subscriptions</a>
+            <a href="tracking.html">Tracking</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="checkout.html" class="cart-link">Cart 🛒</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-section container">
+            <div class="section-heading">
+                <h2>Customize Your Meals</h2>
+                <p>Choose meals that match your preferences and lifestyle.</p>
+            </div>
+
+            <div class="form-container">
+                <div class="form-group">
+                    <label for="mealPlan">Choose Your Meal Plan</label>
+                    <select id="mealPlan">
+                        <option value="3">Starter Plan - Choose 3 Meals</option>
+                        <option value="4">Standard Plan - Choose 4 Meals</option>
+                        <option value="5">Premium Plan - Choose 5 Meals</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="dietFilter">Dietary Preference</label>
+                    <select id="dietFilter">
+                        <option value="all">All Meals</option>
+                        <option value="vegetarian">Vegetarian</option>
+                        <option value="vegan">Vegan</option>
+                        <option value="high-protein">High Protein</option>
+                    </select>
+                </div>
+
+                <p><strong>Selected meals: <span id="selectedCount">0</span></strong></p>
+                <p class="muted">Choose the required number of meals for your plan.</p>
+            </div>
+
+            <div class="card-grid" id="mealList">
+
+                <div class="meal-card" data-diet="vegetarian">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=700" alt="Fresh garden salad">
+                    <div class="card-content">
+                        <h3>Fresh Garden Salad</h3>
+                        <p>A fresh mix of vegetables, greens, and a light dressing.</p>
+                        <p class="price">EGP 150</p>
+                        <label>
+                            <input type="checkbox" class="meal-checkbox" value="Fresh Garden Salad" data-price="150">
+                            Select Meal
+                        </label>
+                    </div>
+                </div>
+
+                <div class="meal-card" data-diet="high-protein">
+                    <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=700" alt="Grilled chicken meal">
+                    <div class="card-content">
+                        <h3>Grilled Chicken Bowl</h3>
+                        <p>Grilled chicken served with rice and fresh vegetables.</p>
+                        <p class="price">EGP 190</p>
+                        <label>
+                            <input type="checkbox" class="meal-checkbox" value="Grilled Chicken Bowl" data-price="190">
+                            Select Meal
+                        </label>
+                    </div>
+                </div>
+
+                <div class="meal-card" data-diet="vegan">
+                    <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?w=700" alt="Vegetable bowl">
+                    <div class="card-content">
+                        <h3>Vegan Power Bowl</h3>
+                        <p>A colorful bowl with grains, vegetables, and plant-based ingredients.</p>
+                        <p class="price">EGP 170</p>
+                        <label>
+                            <input type="checkbox" class="meal-checkbox" value="Vegan Power Bowl" data-price="170">
+                            Select Meal
+                        </label>
+                    </div>
+                </div>
+
+                <div class="meal-card" data-diet="high-protein">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Healthy salmon meal">
+                    <div class="card-content">
+                        <h3>Salmon Rice Bowl</h3>
+                        <p>Salmon served with rice and a side of fresh vegetables.</p>
+                        <p class="price">EGP 230</p>
+                        <label>
+                            <input type="checkbox" class="meal-checkbox" value="Salmon Rice Bowl" data-price="230">
+                            Select Meal
+                        </label>
+                    </div>
+                </div>
+
+                <div class="meal-card" data-diet="vegetarian">
+                    <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=700" alt="Vegetable pasta">
+                    <div class="card-content">
+                        <h3>Vegetable Pasta</h3>
+                        <p>Pasta with fresh vegetables and a delicious tomato sauce.</p>
+                        <p class="price">EGP 160</p>
+                        <label>
+                            <input type="checkbox" class="meal-checkbox" value="Vegetable Pasta" data-price="160">
+                            Select Meal
+                        </label>
+                    </div>
+                </div>
+
+                <div class="meal-card" data-diet="vegan">
+                    <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=700" alt="Healthy quinoa salad">
+                    <div class="card-content">
+                        <h3>Quinoa Vegetable Salad</h3>
+                        <p>Quinoa mixed with fresh vegetables and a light dressing.</p>
+                        <p class="price">EGP 180</p>
+                        <label>
+                            <input type="checkbox" class="meal-checkbox" value="Quinoa Vegetable Salad" data-price="180">
+                            Select Meal
+                        </label>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="form-container">
+                <div id="mealMessage" class="message"></div>
+                <button type="button" class="btn" id="saveMeals">Save My Meals</button>
+                <a href="checkout.html" class="btn btn-outline">Go to Cart</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <h2>NutriBox</h2>
+        <p>Healthy choices. Easier days.</p>
+        <p>© 2026 NutriBox. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriBox | Subscription Plans</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Nutri<span>Box</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="meals.html">Meals</a>
+            <a href="subscription.html" class="active">Subscriptions</a>
+            <a href="tracking.html">Tracking</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="checkout.html" class="cart-link">Cart 🛒</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-section container">
+            <div class="section-heading">
+                <h2>Manage Your Subscription</h2>
+                <p>Choose a plan that fits your weekly routine.</p>
+            </div>
+
+            <div class="card-grid">
+
+                <div class="plan-card">
+                    <h3>Starter Plan</h3>
+                    <p class="plan-price">EGP 900</p>
+                    <p class="muted">Per week</p>
+                    <ul>
+                        <li>5 meals per week</li>
+                        <li>Basic meal customization</li>
+                        <li>Scheduled delivery</li>
+                        <li>Flexible meal selection</li>
+                    </ul>
+                    <button class="btn choose-plan" data-plan="Starter Plan" data-price="900">Choose Plan</button>
+                </div>
+
+                <div class="plan-card featured">
+                    <h3>Standard Plan</h3>
+                    <p class="plan-price">EGP 1,500</p>
+                    <p class="muted">Per week</p>
+                    <ul>
+                        <li>10 meals per week</li>
+                        <li>Full meal customization</li>
+                        <li>Flexible delivery</li>
+                        <li>Weekly meal planning</li>
+                    </ul>
+                    <button class="btn choose-plan" data-plan="Standard Plan" data-price="1500">Choose Plan</button>
+                </div>
+
+                <div class="plan-card">
+                    <h3>Premium Plan</h3>
+                    <p class="plan-price">EGP 2,200</p>
+                    <p class="muted">Per week</p>
+                    <ul>
+                        <li>14 meals per week</li>
+                        <li>Full meal customization</li>
+                        <li>Priority delivery</li>
+                        <li>Flexible scheduling</li>
+                    </ul>
+                    <button class="btn choose-plan" data-plan="Premium Plan" data-price="2200">Choose Plan</button>
+                </div>
+
+            </div>
+
+            <div class="form-container">
+                <h2>Your Subscription</h2>
+                <p class="muted">Your selected plan will appear here.</p>
+
+                <div id="subscriptionDetails">
+                    <p>No subscription selected yet.</p>
+                </div>
+
+                <div id="subscriptionMessage" class="message"></div>
+
+                <div class="form-group">
+                    <label for="deliveryDay">Preferred Delivery Day</label>
+                    <select id="deliveryDay">
+                        <option value="">Choose a day</option>
+                        <option>Saturday</option>
+                        <option>Sunday</option>
+                        <option>Monday</option>
+                        <option>Tuesday</option>
+                        <option>Wednesday</option>
+                        <option>Thursday</option>
+                        <option>Friday</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="deliveryTime">Preferred Delivery Time</label>
+                    <select id="deliveryTime">
+                        <option value="">Choose a time</option>
+                        <option>Morning (9 AM - 12 PM)</option>
+                        <option>Afternoon (12 PM - 4 PM)</option>
+                        <option>Evening (4 PM - 8 PM)</option>
+                    </select>
+                </div>
+
+                <button class="btn" id="saveSubscription">Save Subscription</button>
+                <a href="checkout.html" class="btn btn-outline">Continue to Cart</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <h2>NutriBox</h2>
+        <p>Healthy choices. Easier days.</p>
+        <p>© 2026 NutriBox. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

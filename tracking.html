@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriBox | Order Tracking</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Nutri<span>Box</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="meals.html">Meals</a>
+            <a href="subscription.html">Subscriptions</a>
+            <a href="tracking.html" class="active">Tracking</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="checkout.html" class="cart-link">Cart 🛒</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-section container">
+            <div class="section-heading">
+                <h2>Track Your Order</h2>
+                <p>Stay updated on your NutriBox delivery.</p>
+            </div>
+
+            <div class="form-container">
+                <div class="form-group">
+                    <label for="orderNumber">Enter Your Order Number</label>
+                    <input type="text" id="orderNumber" placeholder="Example: NB1001">
+                </div>
+
+                <button class="btn" id="trackOrder">Track Order</button>
+                <div id="trackingMessage" class="message"></div>
+            </div>
+
+            <div class="tracking-box">
+                <h2>Order Status</h2>
+                <p class="muted">Sample order information</p>
+
+                <div class="summary-row">
+                    <strong>Order Number</strong>
+                    <span id="displayOrder">NB1001</span>
+                </div>
+
+                <div class="summary-row">
+                    <strong>Order Status</strong>
+                    <span class="status" id="orderStatus">Preparing</span>
+                </div>
+
+                <div class="summary-row">
+                    <strong>Estimated Delivery</strong>
+                    <span>Today, 4:00 PM - 6:00 PM</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="deliveryProgress"></div>
+                </div>
+
+                <div class="summary-row">
+                    <span>Order Confirmed</span>
+                    <span>✓</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Preparing Your Meals</span>
+                    <span>✓</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Out for Delivery</span>
+                    <span>Pending</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Delivered</span>
+                    <span>Pending</span>
+                </div>
+            </div>
+
+            <div class="tracking-box">
+                <h2>Delivery Information</h2>
+
+                <div class="form-group">
+                    <label for="deliveryAddress">Delivery Address</label>
+                    <input type="text" id="deliveryAddress" placeholder="Enter your delivery address">
+                </div>
+
+                <div class="form-group">
+                    <label for="deliveryNotes">Delivery Notes</label>
+                    <textarea id="deliveryNotes" rows="3" placeholder="Add any special delivery instructions"></textarea>
+                </div>
+
+                <button class="btn" id="saveDeliveryInfo">Save Delivery Information</button>
+                <div id="deliveryMessage" class="message"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <h2>NutriBox</h2>
+        <p>Healthy choices. Easier days.</p>
+        <p>© 2026 NutriBox. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

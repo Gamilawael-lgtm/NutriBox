@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriBox | Cart & Checkout</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Nutri<span>Box</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="meals.html">Meals</a>
+            <a href="subscription.html">Subscriptions</a>
+            <a href="tracking.html">Tracking</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="checkout.html" class="cart-link">Cart 🛒</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-section container">
+            <div class="section-heading">
+                <h2>Your Cart</h2>
+                <p>Review your selected meals and subscription before checkout.</p>
+            </div>
+
+            <div class="cart-layout">
+                <div>
+                    <div class="cart-item">
+                        <h3>Selected Meals</h3>
+                        <div id="cartItems">
+                            <p class="muted">Your selected meals will appear here.</p>
+                        </div>
+                    </div>
+
+                    <div class="cart-item">
+                        <h3>Subscription</h3>
+                        <div id="cartSubscription">
+                            <p class="muted">No subscription selected.</p>
+                        </div>
+                    </div>
+
+                    <div class="cart-item">
+                        <h3>Delivery Details</h3>
+
+                        <div class="form-group">
+                            <label for="checkoutName">Full Name</label>
+                            <input type="text" id="checkoutName" placeholder="Enter your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="checkoutPhone">Phone Number</label>
+                            <input type="tel" id="checkoutPhone" placeholder="Enter your phone number">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="checkoutAddress">Delivery Address</label>
+                            <textarea id="checkoutAddress" rows="3" placeholder="Enter your delivery address"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="paymentMethod">Payment Method</label>
+                            <select id="paymentMethod">
+                                <option value="">Choose payment method</option>
+                                <option value="Cash on Delivery">Cash on Delivery</option>
+                                <option value="Card on Delivery">Card on Delivery</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="summary-box">
+                    <h3>Order Summary</h3>
+
+                    <div class="summary-row">
+                        <span>Meals Total</span>
+                        <span id="mealsTotal">EGP 0</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Subscription</span>
+                        <span id="subscriptionTotal">EGP 0</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Delivery Fee</span>
+                        <span id="deliveryFee">EGP 50</span>
+                    </div>
+
+                    <div class="summary-row summary-total">
+                        <span>Total</span>
+                        <span id="orderTotal">EGP 50</span>
+                    </div>
+
+                    <button class="btn" id="placeOrder" style="width: 100%; margin-top: 20px;">
+                        Place Order
+                    </button>
+
+                    <div id="checkoutMessage" class="message"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <h2>NutriBox</h2>
+        <p>Healthy choices. Easier days.</p>
+        <p>© 2026 NutriBox. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

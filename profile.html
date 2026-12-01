@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriBox | My Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Nutri<span>Box</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="meals.html">Meals</a>
+            <a href="subscription.html">Subscriptions</a>
+            <a href="tracking.html">Tracking</a>
+            <a href="profile.html" class="active">Profile</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="checkout.html" class="cart-link">Cart 🛒</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-section container">
+            <div class="section-heading">
+                <h2>My Profile</h2>
+                <p>Manage your personal information and food preferences.</p>
+            </div>
+
+            <div class="profile-box">
+                <h2>Personal Information</h2>
+
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="Enter your phone number">
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Delivery Address</label>
+                    <textarea id="address" rows="3" placeholder="Enter your delivery address"></textarea>
+                </div>
+
+                <h2>Food Preferences</h2>
+                <p class="muted">Select the preferences that apply to you.</p>
+
+                <div class="preference-list">
+                    <label class="preference">
+                        <input type="checkbox" name="preferences" value="Vegetarian">
+                        Vegetarian
+                    </label>
+
+                    <label class="preference">
+                        <input type="checkbox" name="preferences" value="Vegan">
+                        Vegan
+                    </label>
+
+                    <label class="preference">
+                        <input type="checkbox" name="preferences" value="High Protein">
+                        High Protein
+                    </label>
+
+                    <label class="preference">
+                        <input type="checkbox" name="preferences" value="Gluten Free">
+                        Gluten Free
+                    </label>
+
+                    <label class="preference">
+                        <input type="checkbox" name="preferences" value="Dairy Free">
+                        Dairy Free
+                    </label>
+
+                    <label class="preference">
+                        <input type="checkbox" name="preferences" value="No Seafood">
+                        No Seafood
+                    </label>
+                </div>
+
+                <div class="form-group" style="margin-top: 25px;">
+                    <label for="allergies">Food Allergies</label>
+                    <textarea id="allergies" rows="3" placeholder="Mention any food allergies"></textarea>
+                </div>
+
+                <button class="btn" id="saveProfile">Save Changes</button>
+
+                <div id="profileMessage" class="message"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <h2>NutriBox</h2>
+        <p>Healthy choices. Easier days.</p>
+        <p>© 2026 NutriBox. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
